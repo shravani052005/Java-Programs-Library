@@ -1,0 +1,12 @@
+# Ignore compiled class files
+*.class
+*.jar
+
+# Ignore build folders
+/bin/
+/out/
+
+# Ignore IDE settings
+.idea/
+.vscode/
+*.iml
